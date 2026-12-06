@@ -1,0 +1,5 @@
+Maximum: 7
+Minimum: 7
+Mean: 7.00
+Odd indices: [7]
+After adding 5: [12, 12]

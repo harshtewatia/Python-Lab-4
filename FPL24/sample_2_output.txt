@@ -1,0 +1,4 @@
+Total Revenue: 40.00
+Top Product: A 20.00
+A: 20.00
+B: 20.00

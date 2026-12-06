@@ -1,0 +1,4 @@
+Total Revenue: 12.00
+Top Product: X 7.00
+B: 5.00
+C: 7.00

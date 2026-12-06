@@ -1,0 +1,7 @@
+Asha: 80.00
+Ravi: 80.00
+Meera: 66.67
+Class Average: 75.56
+Topper: Asha 80.00
+Pass Count: 1
+Failed Students: Ravi, Meera
